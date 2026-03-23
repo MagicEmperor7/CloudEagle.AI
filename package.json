@@ -1,0 +1,15 @@
+{
+  "name": "github-access-report",
+  "version": "1.0.0",
+  "description": "Service that generates access reports for GitHub organization repositories",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "^21.0.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0"
+  }
+}
